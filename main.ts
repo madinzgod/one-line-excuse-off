@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "The cache was stale, so I cleared it. All of it. Including the database it was caching.";
+  "The cache was stale, so I cleared it. All of it. Including, technically, the database it was caching.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
